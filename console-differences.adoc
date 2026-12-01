@@ -1,8 +1,8 @@
 ---
 sidebar: sidebar
 permalink: console-differences.html
-keywords: netapp console, netapp console local deployment, comparison, saas, self-hosted, deployment modes, on-premises, cloud, storage management, data sovereignty, agentless, ONTAP fleet management, policy enforcement, storage class policies, data residency, vCenter, fleet management, workload analyzer, identity federation, autonomous, active directory, bring-your-own-license, local
-summary: "NetApp Console is a SaaS application that uses Console agents to manage cloud and on-premises storage systems. NetApp Console local deployment is a self-hosted, agentless virtual machine for enterprise-scale ONTAP fleet management with policy enforcement, drift remediation, and full data sovereignty."
+keywords: netapp console, netapp console local deployment, compare, saas, self-hosted, virtual machine, VM, storagegrid, e-series, backup and recovery, disaster recovery, fleet management, storage class policies, data sovereignty, active directory, bring-your-own-license, autonomous, local
+summary: "Compare NetApp Console (SaaS) with NetApp Console local deployment, a self-hosted virtual machine (VM) for ONTAP, StorageGRID, and E-Series systems."
 ---
 = How NetApp Console and NetApp Console local deployment differ
 :hardbreaks:
@@ -12,4 +12,7 @@ summary: "NetApp Console is a SaaS application that uses Console agents to manag
 :imagesdir: ./media/
 :allow-uri-read:
 
-include::https://raw.githubusercontent.com/NetAppDocs/console-all-family/main/intro-family.adoc[lines=15..-1]
+[.lead]
+Compare NetApp Console and NetApp Console local deployment to decide which one fits your environment, storage systems, and data services. NetApp Console uses Console agents that you deploy in your environment. Console local deployment is an agentless virtual machine (VM) that manages on-premises ONTAP, StorageGRID, and E-Series systems with policy-driven storage management.
+
+include::https://raw.githubusercontent.com/NetAppDocs/console-all-family/main/intro-family.adoc[lines=13..-1]
