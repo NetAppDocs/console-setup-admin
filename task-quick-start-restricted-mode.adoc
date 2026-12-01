@@ -105,7 +105,7 @@ Note the following:
 
 * BYOL
 +
-For Cloud Volumes ONTAP, both capacity-based licensing and node-based licensing are supported with BYOL. | No
+For Cloud Volumes ONTAP, only capacity-based licensing is supported with BYOL. | No
 | Manage cloud provider credentials | No
 | Multi-factor authentication (local users) | No
 | Notifications | No
