@@ -285,7 +285,7 @@ Note the following:
 
 * BYOL
 +
-For Cloud Volumes ONTAP, both capacity-based licensing and node-based licensing are supported with BYOL. | No
+For Cloud Volumes ONTAP, only capacity-based licensing is supported with BYOL. | No
 | Manage cloud provider credentials | No
 | Multi-factor authentication (local users) | No
 | Notifications | No
@@ -395,11 +395,8 @@ a| Licenses and subscriptions management
 
 * Only BYOL is supported with private mode. 
 
-+
 
-For Cloud Volumes ONTAP BYOL, only node-based licensing is supported. Capacity-based licensing is not supported. Because an outbound internet connection isn't available, you need to manually upload your Cloud Volumes ONTAP licensing file in the Console.
-
-https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-node-licenses.html#add-unassigned-licenses[Learn how to add licenses^]| No
+https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-capacity-licenses.html#how-licenses-are-added-to-netapp-console[Learn how to add licenses^]| No
 | Identity and access management | Yes
 | Manage cloud provider credentials | No
 | Read-only mode | No

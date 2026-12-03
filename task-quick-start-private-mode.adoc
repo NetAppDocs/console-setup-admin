@@ -94,7 +94,7 @@ a| Licenses and subscriptions management
 * Only BYOL is supported with private mode. 
 
 
-https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-node-licenses.html#add-unassigned-licenses[Learn how to add licenses^]| No
+https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-capacity-licenses.html#how-licenses-are-added-to-netapp-console[Learn how to add licenses^]| No
 | Identity and access management | Yes
 | Manage cloud provider credentials | No
 | Read-only mode | No
