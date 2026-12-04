@@ -106,9 +106,7 @@ For browser access and other networking requirements, see link:task-prepare-rest
 [[podman-configuration]]
 == Step 4: Install Podman or Docker Engine
 
-include::_include/os-reqs.adoc[tag=os]
-
-include::_include/podman-docker.adoc[]
+include::_include/podman-docker-restricted-mode.adoc[]
 
 == Step 5: Manually install the NetApp Console restricted mode in your cloud environment (must use for Google Cloud)
 
