@@ -106,7 +106,9 @@ For browser access and other networking requirements, see link:task-prepare-rest
 [[podman-configuration]]
 == Step 4: Install Podman or Docker Engine
 
-include::_include/podman-docker.adoc[]
+Install and configure Podman or Docker Engine on your Linux host before you install the Console agent.
+
+link:task-prepare-restricted-mode.html#podman-configuration[Learn how to prepare Podman or Docker Engine].
 
 == Step 5: Manually install the NetApp Console restricted mode in your cloud environment (must use for Google Cloud)
 

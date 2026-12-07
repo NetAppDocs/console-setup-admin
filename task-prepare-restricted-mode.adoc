@@ -61,7 +61,9 @@ include::_include/os-reqs.adoc[tag=os]
 [[podman-configuration]]
 == Step 4: Prepare Podman or Docker Engine for manual installation
 
-For manual installations, install and configure Podman or Docker Engine by following the instructions in the link:task-install-restricted-mode-manual.html#podman-configuration[manual installation topic].
+For manual installations, install Podman or Docker Engine on your Linux host before you install the Console agent.
+
+include::_include/podman-docker.adoc[]
 
 [[step-5-prepare-network-access]]
 == Step 5: Prepare network access for restricted mode
