@@ -19,7 +19,7 @@ NOTE: When you deploy a Console agent with your vCenter tools, you can use the V
 
 
 == Prepare to install the Console agent
-Before installation, make sure your VM host meets the requirements and the Console agent can access the internet and targeted networks. To use NetApp data services or Cloud Volumes ONTAP, create cloud provider credentials for the Console agent to perform actions on your behalf.
+Before installation, make sure your VM host meets the requirements and the Console agent can access the internet and targeted networks. To use NetApp data services, create cloud provider credentials for the Console agent to perform actions on your behalf.
 
 === Review Console agent host requirements
 
